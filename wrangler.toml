@@ -1,0 +1,6 @@
+name = "school-website-dorud"
+main = "main.py"
+compatibility_date = "2024-01-01"
+
+[build]
+command = "pip install -r requirements.txt"
