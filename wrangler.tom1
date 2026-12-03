@@ -1,0 +1,7 @@
+name = "school-website-dorud"
+main = "main.py"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["python_workers"]
+
+[build]
+command = "pip install flask flask-sqlalchemy gunicorn"
